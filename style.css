@@ -8,15 +8,15 @@
 }
 
 :root {
-    --background: #fff8f1;
-    --card: #ffffff;
-    --blue: #e86a4a;
-    --white: #2d2430;
-    --gray: #756b78;
-    --border: rgba(45, 36, 48, 0.12);
-    --glow: rgba(232, 106, 74, 0.16);
-    --accent-soft: #fff0e8;
-    --dark-accent: #4d3041;
+    --background: #0b0b0b;
+    --card: #171717;
+    --blue: #ffffff;
+    --white: #ffffff;
+    --gray: #a3a3a3;
+    --border: rgba(255, 255, 255, 0.14);
+    --glow: rgba(255, 255, 255, 0.12);
+    --accent-soft: #252525;
+    --dark-accent: #000000;
 }
 
 html {
@@ -26,8 +26,8 @@ html {
 body {
     font-family: 'Poppins', sans-serif;
     background:
-        radial-gradient(circle at 8% 8%, rgba(255, 196, 123, 0.28), transparent 24rem),
-        radial-gradient(circle at 92% 18%, rgba(232, 106, 74, 0.14), transparent 26rem),
+        radial-gradient(circle at 8% 8%, rgba(255, 255, 255, 0.06), transparent 24rem),
+        radial-gradient(circle at 92% 18%, rgba(255, 255, 255, 0.04), transparent 26rem),
         var(--background);
     color: var(--white);
     line-height: 1.6;
@@ -47,7 +47,7 @@ body {
     padding: 0.7rem 1rem;
     border-radius: 0.5rem;
     background: var(--blue);
-    color: #ffffff;
+    color: #000000;
     font-weight: 700;
 }
 
@@ -70,7 +70,7 @@ header {
     position: fixed;
     top: 0;
     width: 100%;
-    background: rgba(255, 248, 241, 0.92);
+    background: rgba(11, 11, 11, 0.92);
     backdrop-filter: blur(15px);
     z-index: 1000;
     border-bottom: 1px solid var(--border);
@@ -306,7 +306,7 @@ header {
 /* ABOUT */
 .about,
 .projects {
-    background: rgba(255, 240, 232, 0.72);
+    background: #101010;
 }
 
 .about-content {
@@ -532,7 +532,7 @@ header {
 
 .modal-project-card {
     padding: 22px;
-    background: #fff8f1;
+    background: #0b0b0b;
     border: 1px solid rgba(45, 36, 48, 0.12);
     border-radius: 12px;
 }
@@ -555,7 +555,7 @@ header {
 .empty-project {
     text-align: center;
     color: var(--gray);
-    background: #fffaf6;
+    background: #101010;
     padding: 30px;
     border-radius: 12px;
     font-size: 13px;
@@ -676,7 +676,7 @@ footer a:hover {
         top: 75px;
         left: 0;
         width: 100%;
-        background: #fffaf6;
+        background: #101010;
         flex-direction: column;
         padding: 25px 6%;
         gap: 22px;
