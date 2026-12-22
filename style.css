@@ -188,12 +188,13 @@ header {
 
 .primary {
     background: var(--blue);
-    color: #ffffff;
+    color: #000000;
 }
 
 .primary:hover {
     transform: translateY(-4px);
-    box-shadow: 0 8px 25px rgba(232, 106, 74, 0.25);
+    background: #dcdcdc;
+    box-shadow: 0 8px 25px rgba(255, 255, 255, 0.2);
 }
 
 .secondary {
@@ -239,7 +240,7 @@ header {
     height: 380px;
     border: 2px solid var(--blue);
     border-radius: 160px 160px 25px 25px;
-    box-shadow: 0 0 0 10px rgba(56, 189, 248, 0.04), 0 24px 70px rgba(0, 0, 0, 0.28);
+    box-shadow: 0 0 0 10px rgba(255, 255, 255, 0.04), 0 24px 70px rgba(0, 0, 0, 0.28);
     padding: 10px;
     overflow: hidden;
 }
@@ -394,7 +395,7 @@ header {
 }
 
 .skill-card:hover {
-    box-shadow: 0 10px 30px rgba(232, 106, 74, 0.08);
+    box-shadow: 0 10px 30px rgba(255, 255, 255, 0.08);
 }
 
 .click-hint {
