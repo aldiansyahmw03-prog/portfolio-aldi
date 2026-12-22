@@ -8,17 +8,51 @@
 }
 
 :root {
-    --background: #080d18;
-    --card: #111a2c;
-    --blue: #38bdf8;
-    --white: #f8fafc;
-    --gray: #94a3b8;
+    --background: #fff8f1;
+    --card: #ffffff;
+    --blue: #e86a4a;
+    --white: #2d2430;
+    --gray: #756b78;
+    --border: rgba(45, 36, 48, 0.12);
+    --glow: rgba(232, 106, 74, 0.16);
+    --accent-soft: #fff0e8;
+    --dark-accent: #4d3041;
+}
+
+html {
+    scroll-behavior: smooth;
 }
 
 body {
     font-family: 'Poppins', sans-serif;
-    background: var(--background);
+    background:
+        radial-gradient(circle at 8% 8%, rgba(255, 196, 123, 0.28), transparent 24rem),
+        radial-gradient(circle at 92% 18%, rgba(232, 106, 74, 0.14), transparent 26rem),
+        var(--background);
     color: var(--white);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+::selection {
+    color: #ffffff;
+    background: var(--blue);
+}
+
+.skip-link {
+    position: fixed;
+    top: -100px;
+    left: 1rem;
+    z-index: 3000;
+    padding: 0.7rem 1rem;
+    border-radius: 0.5rem;
+    background: var(--blue);
+    color: #ffffff;
+    font-weight: 700;
+}
+
+.skip-link:focus {
+    top: 1rem;
 }
 
 a {
@@ -27,7 +61,7 @@ a {
 }
 
 section {
-    padding: 110px 9%;
+    padding: clamp(78px, 10vw, 120px) 9%;
     scroll-margin-top: 75px;
 }
 
@@ -36,10 +70,11 @@ header {
     position: fixed;
     top: 0;
     width: 100%;
-    background: rgba(8, 13, 24, 0.94);
+    background: rgba(255, 248, 241, 0.92);
     backdrop-filter: blur(15px);
     z-index: 1000;
-    border-bottom: 1px solid rgba(255,255,255,0.06);
+    border-bottom: 1px solid var(--border);
+    box-shadow: 0 4px 20px rgba(77, 48, 65, 0.04);
 }
 
 .navbar {
@@ -70,7 +105,7 @@ header {
 .nav-link {
     font-size: 13px;
     color: var(--gray);
-    transition: 0.3s;
+    transition: color 0.3s ease, transform 0.3s ease;
 }
 
 .nav-link:hover,
@@ -92,8 +127,9 @@ header {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 60px;
+    gap: clamp(32px, 7vw, 96px);
     padding-top: 140px;
+    position: relative;
 }
 
 .home-content {
@@ -152,12 +188,12 @@ header {
 
 .primary {
     background: var(--blue);
-    color: #08111d;
+    color: #ffffff;
 }
 
 .primary:hover {
     transform: translateY(-4px);
-    box-shadow: 0 8px 25px rgba(56,189,248,0.25);
+    box-shadow: 0 8px 25px rgba(232, 106, 74, 0.25);
 }
 
 .secondary {
@@ -167,7 +203,7 @@ header {
 
 .secondary:hover {
     background: var(--blue);
-    color: #08111d;
+    color: #ffffff;
 }
 
 .socials {
@@ -182,14 +218,14 @@ header {
     display: grid;
     place-items: center;
     color: var(--blue);
-    border: 1px solid #26364b;
+    border: 1px solid var(--border);
     border-radius: 50%;
     transition: 0.3s;
 }
 
 .socials a:hover {
     background: var(--blue);
-    color: #08111d;
+    color: #ffffff;
 }
 
 /* FOTO */
@@ -203,6 +239,7 @@ header {
     height: 380px;
     border: 2px solid var(--blue);
     border-radius: 160px 160px 25px 25px;
+    box-shadow: 0 0 0 10px rgba(56, 189, 248, 0.04), 0 24px 70px rgba(0, 0, 0, 0.28);
     padding: 10px;
     overflow: hidden;
 }
@@ -238,7 +275,7 @@ header {
     left: -60px;
     padding: 14px 20px;
     background: var(--card);
-    border: 1px solid #26364b;
+    border: 1px solid rgba(45, 36, 48, 0.12);
     border-radius: 10px;
     display: flex;
     gap: 10px;
@@ -269,7 +306,7 @@ header {
 /* ABOUT */
 .about,
 .projects {
-    background: #0b1220;
+    background: rgba(255, 240, 232, 0.72);
 }
 
 .about-content {
@@ -282,10 +319,11 @@ header {
 .skill-card,
 .project-card {
     background: var(--card);
-    border: 1px solid #1e2c42;
-    padding: 30px;
+    border: 1px solid rgba(45, 36, 48, 0.1);
+    padding: clamp(22px, 3vw, 30px);
     border-radius: 13px;
-    transition: 0.3s;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.12);
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
 }
 
 .about-card:hover,
@@ -293,6 +331,7 @@ header {
 .project-card:hover {
     transform: translateY(-8px);
     border-color: var(--blue);
+    box-shadow: 0 16px 40px var(--glow);
 }
 
 .about-card i {
@@ -355,7 +394,7 @@ header {
 }
 
 .skill-card:hover {
-    box-shadow: 0 10px 30px rgba(56,189,248,0.08);
+    box-shadow: 0 10px 30px rgba(232, 106, 74, 0.08);
 }
 
 .click-hint {
@@ -373,7 +412,7 @@ header {
 }
 
 .project-icon {
-    background: rgba(56,189,248,0.1);
+    background: var(--accent-soft);
     width: 65px;
     height: 65px;
     display: grid;
@@ -415,7 +454,7 @@ header {
     font-size: 10px;
     padding: 6px 12px;
     border-radius: 5px;
-    background: #1d2b40;
+    background: var(--accent-soft);
     color: var(--blue);
 }
 
@@ -438,7 +477,7 @@ header {
 
 .modal-content {
     background: var(--card);
-    border: 1px solid #26364b;
+    border: 1px solid rgba(45, 36, 48, 0.12);
     border-radius: 15px;
     padding: 35px;
     width: 100%;
@@ -493,8 +532,8 @@ header {
 
 .modal-project-card {
     padding: 22px;
-    background: #080d18;
-    border: 1px solid #26364b;
+    background: #fff8f1;
+    border: 1px solid rgba(45, 36, 48, 0.12);
     border-radius: 12px;
 }
 
@@ -516,7 +555,7 @@ header {
 .empty-project {
     text-align: center;
     color: var(--gray);
-    background: #080d18;
+    background: #fffaf6;
     padding: 30px;
     border-radius: 12px;
     font-size: 13px;
@@ -530,7 +569,7 @@ header {
     background: var(--card);
     padding: 45px 30px;
     border-radius: 15px;
-    border: 1px solid #26364b;
+    border: 1px solid var(--border);
 }
 
 .contact-box > i {
@@ -637,7 +676,7 @@ footer a:hover {
         top: 75px;
         left: 0;
         width: 100%;
-        background: #111a2c;
+        background: #fffaf6;
         flex-direction: column;
         padding: 25px 6%;
         gap: 22px;
@@ -685,5 +724,20 @@ footer a:hover {
     footer {
         flex-direction: column;
         text-align: center;
+    }
+
+    .contact-links .btn {
+        width: 100%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
     }
 }

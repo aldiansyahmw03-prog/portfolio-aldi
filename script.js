@@ -25,15 +25,12 @@ navLinks.forEach(link => {
 /* ANIMASI SCROLL */
 
 const observer = new IntersectionObserver((entries) => {
-
     entries.forEach(entry => {
-
         if (entry.isIntersecting) {
             entry.target.classList.add("show");
+            observer.unobserve(entry.target);
         }
-
     });
-
 }, {
     threshold: 0.15
 });
@@ -92,7 +89,11 @@ function typeEffect() {
     setTimeout(typeEffect, deleting ? 50 : 100);
 }
 
-typeEffect();
+if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    typeEffect();
+} else {
+    typingElement.textContent = professions[0];
+}
 
 /* DATA PROYEK */
 
@@ -260,11 +261,23 @@ projectModal.addEventListener("click", function(event) {
 /* TUTUP POPUP DENGAN ESC */
 
 document.addEventListener("keydown", function(event) {
-
     if (event.key === "Escape") {
         closeProjects();
     }
 
+    if (event.key === "Tab" && projectModal.classList.contains("active")) {
+        const focusable = projectModal.querySelectorAll("button, a, [tabindex]:not([tabindex='-1'])");
+        const first = focusable[0];
+        const last = focusable[focusable.length - 1];
+
+        if (event.shiftKey && document.activeElement === first) {
+            event.preventDefault();
+            last.focus();
+        } else if (!event.shiftKey && document.activeElement === last) {
+            event.preventDefault();
+            first.focus();
+        }
+    }
 });
 
 /* NAVBAR AKTIF */
