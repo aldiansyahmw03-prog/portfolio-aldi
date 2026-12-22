@@ -323,6 +323,19 @@ header {
 .skill-card {
     text-align: center;
     cursor: pointer;
+    width: 100%;
+    color: var(--white);
+    font-family: inherit;
+    appearance: none;
+}
+
+.skill-card:focus-visible,
+.close-modal:focus-visible,
+.nav-link:focus-visible,
+.btn:focus-visible,
+.menu-toggle:focus-visible {
+    outline: 3px solid var(--blue);
+    outline-offset: 4px;
 }
 
 .skill-card i {

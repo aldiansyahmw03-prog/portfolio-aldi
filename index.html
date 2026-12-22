@@ -4,6 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio Aldiansyah Muda Waskita, siswa PPLG yang tertarik pada pengembangan website dan aplikasi.">
+    <meta name="theme-color" content="#080d18">
 
     <title>Portofolio | Aldiansyah Muda Waskita</title>
 
@@ -29,7 +31,7 @@
             <li><a href="#contact" class="nav-link">Kontak</a></li>
         </ul>
 
-        <button class="menu-toggle" id="menu-toggle" aria-label="Menu">
+        <button class="menu-toggle" id="menu-toggle" aria-label="Buka menu navigasi" aria-controls="nav-menu" aria-expanded="false">
             <i data-lucide="menu"></i>
         </button>
     </nav>
@@ -62,16 +64,6 @@
             <a href="#contact" class="btn secondary">Hubungi Saya</a>
         </div>
 
-        <div class="socials">
-            <a href="https://github.com/" target="_blank" aria-label="GitHub">
-                <i data-lucide="github"></i>
-            </a>
-
-            <a href="https://instagram.com/" target="_blank" aria-label="Instagram">
-                <i data-lucide="instagram"></i>
-            </a>
-        </div>
-
     </div>
 
     <!-- FOTO PROFIL -->
@@ -81,7 +73,7 @@
 
             <img
                 src="./foto-aldi.jpeg"
-                alt="Foto Aldiansyah"
+                alt="Foto Aldiansyah Muda Waskita"
                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
             >
 
@@ -116,8 +108,8 @@
             <h3>Profil Pribadi</h3>
             <p>
                 Nama saya Aldiansyah Muda Waskita.
-                Saya adalah seorang pelajar yang memiliki minat
-                dalam bidang teknologi dan pemrograman.
+                Saya adalah Siswa di SMK AK NUSA BANGSA dengan jurusan Pengembangan Perangkat Lunak dan Gim (PPLG).
+
             </p>
         </div>
 
@@ -156,47 +148,47 @@
 
     <div class="skills-grid reveal">
 
-        <div class="skill-card" data-skill="HTML">
+        <button class="skill-card" type="button" data-skill="HTML" aria-label="Lihat proyek HTML">
             <i data-lucide="code"></i>
             <h3>HTML</h3>
             <p>Struktur halaman website.</p>
             <span class="click-hint">Lihat Proyek →</span>
-        </div>
+        </button>
 
-        <div class="skill-card" data-skill="CSS">
+        <button class="skill-card" type="button" data-skill="CSS" aria-label="Lihat proyek CSS">
             <i data-lucide="palette"></i>
             <h3>CSS</h3>
             <p>Desain dan tampilan website.</p>
             <span class="click-hint">Lihat Proyek →</span>
-        </div>
+        </button>
 
-        <div class="skill-card" data-skill="JavaScript">
+        <button class="skill-card" type="button" data-skill="JavaScript" aria-label="Lihat proyek JavaScript">
             <i data-lucide="file-code"></i>
             <h3>JavaScript</h3>
             <p>Interaksi dan fungsi website.</p>
             <span class="click-hint">Lihat Proyek →</span>
-        </div>
+        </button>
 
-        <div class="skill-card" data-skill="PHP">
+        <button class="skill-card" type="button" data-skill="PHP" aria-label="Lihat proyek PHP">
             <i data-lucide="database"></i>
             <h3>PHP & MySQL</h3>
             <p>Pengembangan backend dan database.</p>
             <span class="click-hint">Lihat Proyek →</span>
-        </div>
+        </button>
 
-        <div class="skill-card" data-skill="Laravel">
+        <button class="skill-card" type="button" data-skill="Laravel" aria-label="Lihat proyek Laravel">
             <i data-lucide="layers"></i>
             <h3>Laravel</h3>
             <p>Framework pengembangan web.</p>
             <span class="click-hint">Lihat Proyek →</span>
-        </div>
+        </button>
 
-        <div class="skill-card" data-skill="Flutter">
+        <button class="skill-card" type="button" data-skill="Flutter" aria-label="Lihat proyek Flutter">
             <i data-lucide="smartphone"></i>
             <h3>Flutter</h3>
             <p>Pengembangan aplikasi mobile.</p>
             <span class="click-hint">Lihat Proyek →</span>
-        </div>
+        </button>
 
     </div>
 
@@ -281,7 +273,7 @@
                 Chat WhatsApp
             </a>
 
-            <a href="mailto:emailkamu@gmail.com" class="btn secondary">
+            <a href="mailto:aldiansyahmw03@gmail.com" class="btn secondary">
                 <i data-lucide="mail"></i>
                 Kirim Email
             </a>
@@ -294,15 +286,15 @@
 </main>
 
 <!-- POPUP PROYEK -->
-<div class="project-modal" id="projectModal">
+<div class="project-modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
 
     <div class="modal-content">
 
-        <button class="close-modal" id="closeModal">&times;</button>
+        <button class="close-modal" id="closeModal" type="button" aria-label="Tutup popup">&times;</button>
 
         <p class="modal-label">PORTOFOLIO SAYA</p>
 
-        <h2>Proyek <span id="projectTitle"></span></h2>
+        <h2 id="modalTitle">Proyek <span id="projectTitle"></span></h2>
 
         <div id="projectList" class="modal-project-list"></div>
 

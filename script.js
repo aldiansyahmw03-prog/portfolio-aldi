@@ -6,12 +6,19 @@ const navMenu = document.getElementById("nav-menu");
 const navLinks = document.querySelectorAll(".nav-link");
 
 menuToggle.addEventListener("click", () => {
-    navMenu.classList.toggle("active");
+    const isOpen = navMenu.classList.toggle("active");
+    menuToggle.setAttribute("aria-expanded", String(isOpen));
+    menuToggle.setAttribute(
+        "aria-label",
+        isOpen ? "Tutup menu navigasi" : "Buka menu navigasi"
+    );
 });
 
 navLinks.forEach(link => {
     link.addEventListener("click", () => {
         navMenu.classList.remove("active");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.setAttribute("aria-label", "Buka menu navigasi");
     });
 });
 
@@ -148,6 +155,8 @@ const skillCards = document.querySelectorAll(".skill-card");
 const projectModal = document.getElementById("projectModal");
 const projectTitle = document.getElementById("projectTitle");
 const projectList = document.getElementById("projectList");
+const closeModalButton = document.getElementById("closeModal");
+let lastFocusedElement = null;
 
 skillCards.forEach(card => {
 
@@ -162,6 +171,7 @@ skillCards.forEach(card => {
 });
 
 function showProjects(skill) {
+    lastFocusedElement = document.activeElement;
 
     const selectedProjects = projects[skill] || [];
 
@@ -214,6 +224,7 @@ function showProjects(skill) {
     document.body.style.overflow = "hidden";
 
     lucide.createIcons();
+    closeModalButton.focus();
 
 }
 
@@ -221,9 +232,16 @@ function showProjects(skill) {
 
 function closeProjects() {
 
+    if (!projectModal.classList.contains("active")) {
+        return;
+    }
+
     projectModal.classList.remove("active");
 
     document.body.style.overflow = "auto";
+    if (lastFocusedElement) {
+        lastFocusedElement.focus();
+    }
 
 }
 
