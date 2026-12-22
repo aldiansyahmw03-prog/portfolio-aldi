@@ -1,0 +1,322 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Portofolio | Aldiansyah Muda Waskita</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header>
+    <nav class="navbar">
+        <a href="#home" class="logo">ALDI<span>.</span></a>
+
+        <ul class="nav-menu" id="nav-menu">
+            <li><a href="#home" class="nav-link active">Home</a></li>
+            <li><a href="#about" class="nav-link">Tentang Saya</a></li>
+            <li><a href="#skills" class="nav-link">Keahlian</a></li>
+            <li><a href="#projects" class="nav-link">Proyek</a></li>
+            <li><a href="#contact" class="nav-link">Kontak</a></li>
+        </ul>
+
+        <button class="menu-toggle" id="menu-toggle" aria-label="Menu">
+            <i data-lucide="menu"></i>
+        </button>
+    </nav>
+</header>
+
+<main>
+
+<!-- HOME -->
+<section class="home section" id="home">
+
+    <div class="home-content reveal">
+
+        <p class="intro">HALO, SELAMAT DATANG DI PORTOFOLIO SAYA</p>
+
+        <h1>
+            Saya <span>Aldiansyah</span><br>
+            Muda Waskita
+        </h1>
+
+        <h2>Seorang <span id="typing"></span></h2>
+
+        <p class="description">
+            Saya merupakan siswa jurusan Pengembangan Perangkat Lunak
+            dan Gim (PPLG) yang memiliki ketertarikan dalam dunia
+            teknologi, pemrograman, dan pengembangan website.
+        </p>
+
+        <div class="home-buttons">
+            <a href="#projects" class="btn primary">Lihat Proyek</a>
+            <a href="#contact" class="btn secondary">Hubungi Saya</a>
+        </div>
+
+        <div class="socials">
+            <a href="https://github.com/" target="_blank" aria-label="GitHub">
+                <i data-lucide="github"></i>
+            </a>
+
+            <a href="https://instagram.com/" target="_blank" aria-label="Instagram">
+                <i data-lucide="instagram"></i>
+            </a>
+        </div>
+
+    </div>
+
+    <!-- FOTO PROFIL -->
+    <div class="home-image reveal">
+
+        <div class="image-border">
+
+            <img
+                src="./foto-aldi.jpeg"
+                alt="Foto Aldiansyah"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            >
+
+            <div class="photo-placeholder">
+                <i data-lucide="user-round"></i>
+                <span>Foto Kamu</span>
+            </div>
+
+        </div>
+
+        <div class="floating-card">
+            <i data-lucide="code-2"></i>
+            <span>Future Developer</span>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- TENTANG SAYA -->
+<section class="about section" id="about">
+
+    <div class="section-heading reveal">
+        <p>KENALI SAYA</p>
+        <h2>Tentang <span>Saya</span></h2>
+    </div>
+
+    <div class="about-content reveal">
+
+        <div class="about-card">
+            <i data-lucide="user-round"></i>
+            <h3>Profil Pribadi</h3>
+            <p>
+                Nama saya Aldiansyah Muda Waskita.
+                Saya adalah seorang pelajar yang memiliki minat
+                dalam bidang teknologi dan pemrograman.
+            </p>
+        </div>
+
+        <div class="about-card">
+            <i data-lucide="graduation-cap"></i>
+            <h3>Pendidikan</h3>
+            <p>
+                Saya menempuh pendidikan di SMK dengan jurusan
+                Pengembangan Perangkat Lunak dan Gim (PPLG).
+            </p>
+        </div>
+
+        <div class="about-card">
+            <i data-lucide="target"></i>
+            <h3>Tujuan Saya</h3>
+            <p>
+                Saya ingin terus belajar, meningkatkan kemampuan,
+                dan mengembangkan aplikasi serta website yang bermanfaat.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- KEAHLIAN -->
+<section class="skills section" id="skills">
+
+    <div class="section-heading reveal">
+        <p>KEMAMPUAN SAYA</p>
+        <h2>Keahlian <span>Saya</span></h2>
+        <p class="skill-subtitle">
+            Klik keahlian untuk melihat proyek saya
+        </p>
+    </div>
+
+    <div class="skills-grid reveal">
+
+        <div class="skill-card" data-skill="HTML">
+            <i data-lucide="code"></i>
+            <h3>HTML</h3>
+            <p>Struktur halaman website.</p>
+            <span class="click-hint">Lihat Proyek →</span>
+        </div>
+
+        <div class="skill-card" data-skill="CSS">
+            <i data-lucide="palette"></i>
+            <h3>CSS</h3>
+            <p>Desain dan tampilan website.</p>
+            <span class="click-hint">Lihat Proyek →</span>
+        </div>
+
+        <div class="skill-card" data-skill="JavaScript">
+            <i data-lucide="file-code"></i>
+            <h3>JavaScript</h3>
+            <p>Interaksi dan fungsi website.</p>
+            <span class="click-hint">Lihat Proyek →</span>
+        </div>
+
+        <div class="skill-card" data-skill="PHP">
+            <i data-lucide="database"></i>
+            <h3>PHP & MySQL</h3>
+            <p>Pengembangan backend dan database.</p>
+            <span class="click-hint">Lihat Proyek →</span>
+        </div>
+
+        <div class="skill-card" data-skill="Laravel">
+            <i data-lucide="layers"></i>
+            <h3>Laravel</h3>
+            <p>Framework pengembangan web.</p>
+            <span class="click-hint">Lihat Proyek →</span>
+        </div>
+
+        <div class="skill-card" data-skill="Flutter">
+            <i data-lucide="smartphone"></i>
+            <h3>Flutter</h3>
+            <p>Pengembangan aplikasi mobile.</p>
+            <span class="click-hint">Lihat Proyek →</span>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PROYEK -->
+<section class="projects section" id="projects">
+
+    <div class="section-heading reveal">
+        <p>HASIL KARYA</p>
+        <h2>Proyek <span>Saya</span></h2>
+    </div>
+
+    <div class="project-grid reveal">
+
+        <div class="project-card">
+            <div class="project-icon">
+                <i data-lucide="globe"></i>
+            </div>
+
+            <span>WEB DEVELOPMENT</span>
+            <h3>Company Profile</h3>
+
+            <p>
+                Website profil perusahaan PT Solusi Net Nusantara
+                untuk menampilkan informasi dan layanan perusahaan.
+            </p>
+
+            <div class="tags">
+                <span>Laravel</span>
+                <span>PHP</span>
+                <span>Filament</span>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="project-icon">
+                <i data-lucide="users"></i>
+            </div>
+
+            <span>APPLICATION</span>
+            <h3>Manajemen Data Siswa</h3>
+
+            <p>
+                Aplikasi untuk mengelola data siswa,
+                melakukan pencarian, dan mengatur informasi siswa.
+            </p>
+
+            <div class="tags">
+                <span>Flutter</span>
+                <span>Dart</span>
+                <span>Firebase</span>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- KONTAK -->
+<section class="contact section" id="contact">
+
+    <div class="section-heading reveal">
+        <p>TERHUBUNG DENGAN SAYA</p>
+        <h2>Hubungi <span>Saya</span></h2>
+    </div>
+
+    <div class="contact-box reveal">
+
+        <i data-lucide="send"></i>
+
+        <h3>Mari Terhubung!</h3>
+
+        <p>
+            Terima kasih telah mengunjungi portofolio saya.
+            Silakan hubungi saya melalui WhatsApp atau email.
+        </p>
+
+        <div class="contact-links">
+            <a href="https://wa.me/6289516866273" class="btn primary" target="_blank" rel="noopener noreferrer">
+                <i data-lucide="message-circle"></i>
+                Chat WhatsApp
+            </a>
+
+            <a href="mailto:emailkamu@gmail.com" class="btn secondary">
+                <i data-lucide="mail"></i>
+                Kirim Email
+            </a>
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+<!-- POPUP PROYEK -->
+<div class="project-modal" id="projectModal">
+
+    <div class="modal-content">
+
+        <button class="close-modal" id="closeModal">&times;</button>
+
+        <p class="modal-label">PORTOFOLIO SAYA</p>
+
+        <h2>Proyek <span id="projectTitle"></span></h2>
+
+        <div id="projectList" class="modal-project-list"></div>
+
+    </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 <span>ALDI.</span> All Rights Reserved.</p>
+    <a href="#home">Kembali ke atas ↑</a>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
